@@ -100,16 +100,7 @@ Here are some of my current projects:
 
 <table>
 <tr>
-<td width="50%" valign="top">
 
-### 🎌 PL Final Anime
-
-An anime-related project developed as part of a programming project.
-
-[![Repository](https://img.shields.io/badge/View%20Repository-167D83?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lucyyy31/PL-Final-Anime)
-
-</td>
-<td width="50%" valign="top">
 
 ### 🧩 RFFM Widget
 
